@@ -1,0 +1,45 @@
+{
+  "name": "twoplaces",
+  "version": "0.1.0",
+  "description": "Finds the places where a website disagrees with itself: numbers and prices that differ between pages, dead links, missing pages that answer 200, support addresses that cannot receive mail.",
+  "type": "module",
+  "bin": {
+    "twoplaces": "bin/twoplaces.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "qa",
+    "testing",
+    "website",
+    "consistency",
+    "broken-links",
+    "pricing",
+    "smoke-test",
+    "cli"
+  ],
+  "author": "Zara Shafiq",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zarashafiq/twoplaces.git"
+  },
+  "homepage": "https://github.com/zarashafiq/twoplaces#readme",
+  "bugs": {
+    "url": "https://github.com/zarashafiq/twoplaces/issues"
+  }
+}
